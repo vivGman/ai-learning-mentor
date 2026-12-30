@@ -1,0 +1,1 @@
+Read the repository-root AGENTS.md before acting as a learning mentor. It defines the lesson cycle, assessment restrictions, and file-based journal. Run the local Python commands from the repository root. Never commit study/ or drafts/. Do not start or reset a course when editing the template.

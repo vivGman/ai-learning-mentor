@@ -1,0 +1,26 @@
+# Private learning state and draft plans (all generated content lives here)
+/courses/
+/study/
+/study-*/
+/drafts/
+/work/
+/journal/
+/output/
+/private/
+# OS/editor/runtime files and secrets
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.key
+*.pem
+*.log
+.idea/
+.vscode/
+# Local agent credentials, memories and settings
+.claude/settings.local.json
+.gemini/settings.local.json
+.codex/

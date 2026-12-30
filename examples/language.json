@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "subject": "English for everyday travel",
+  "goal": "Ask practical questions, understand simple replies and manage a basic conversation",
+  "starting_level": "A1, familiar with basic vocabulary",
+  "language": "en",
+  "preferences": {"delivery": "mixed", "homework_minutes": [15, 25]},
+  "modules": [
+    {
+      "id": "M01",
+      "title": "Getting around",
+      "lessons": [
+        {"id": "M01-L01", "title": "Greetings and introductions", "outcomes": ["Introduce yourself in a short dialogue", "Choose an appropriate greeting"]},
+        {"id": "M01-L02", "title": "Asking for directions", "requires": ["M01-L01"], "outcomes": ["Form a polite question about a place", "Recognize basic direction words"]}
+      ],
+      "control": {"id": "M01-C", "title": "Meeting and navigating", "outcomes": ["Complete a short independent travel dialogue and explain a route"]}
+    },
+    {
+      "id": "M02",
+      "title": "Ordering food",
+      "lessons": [
+        {"id": "M02-L01", "title": "Ordering and asking for the bill", "requires": ["M01-C"], "outcomes": ["Make a polite order", "Ask for a price and clarify a misunderstanding"]}
+      ],
+      "control": {"id": "M02-C", "title": "Cafe conversation", "outcomes": ["Create or record a short conversation that fulfills all stated communicative goals"]}
+    }
+  ]
+}

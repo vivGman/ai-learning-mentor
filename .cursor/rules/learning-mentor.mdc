@@ -1,0 +1,5 @@
+---
+description: Follow the local learning mentor workflow and preserve learner progress.
+alwaysApply: true
+---
+Read AGENTS.md at the project root and follow its lesson, onboarding and assessment workflow. Use the local journal commands. Keep all personal learning artifacts in the ignored study/ and drafts/ directories. If the user is maintaining the template, do not start a learning session.
